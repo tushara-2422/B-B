@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact</title>
+<meta name="description" content="Book a site visit in Bangalore.">
+<link rel="icon" type="image/png" href="images/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400..600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header></header>
+
+<main id="main">
+<section id="contact">
+  <h1>Show us your plot</h1>
+  <p>Fill in the blanks and watch your home go up. Then we visit and measure.</p>
+  <form id="visit">
+    <p class="tale">My name is <span><input id="visit-name" aria-label="Your name" placeholder="your name" autocomplete="name" required>.</span> I am planning <select id="visit-type" aria-label="What are you planning?"><option value="New home">a new home</option><option value="Structure only">only the structure</option><option value="Interiors and finishing">interiors and finishing</option><option value="Renovation or extra floor">a renovation or extra floor</option><option value="Commercial building">a commercial building</option></select> in <span><input id="visit-place" aria-label="Plot location" placeholder="area or road">.</span> You can call me on <span><input id="visit-phone" aria-label="Phone" type="tel" placeholder="phone number" autocomplete="tel" required pattern="[0-9+\s\-]{7,}" title="Digits, spaces, + or -">.</span></p>
+    <div class="note-row"><textarea id="visit-note" rows="1" aria-label="Anything else" placeholder="Anything else we should know?"></textarea><button class="btn" type="submit">Prepare my request</button></div>
+    <div id="ready" tabindex="-1" hidden>
+      <h3>Your request is ready to send</h3><pre id="ready-text"></pre>
+      <p><a id="ready-wa" class="btn" target="_blank" rel="noopener" hidden>Send on WhatsApp</a><a id="ready-mail" class="btn">Send by email</a><button id="ready-copy" class="btn ghost" type="button">Copy text</button><button id="ready-edit" class="btn ghost" type="button">Change it</button></p>
+    </div>
+  </form>
+  <div class="ground">
+    <div><h2>Prefer to talk?</h2><p><a data-tel><span data-site="phone"></span></a></p><p data-site="hours"></p></div>
+    <div id="site" aria-hidden="true"><img src="images/rising/plot.webp" alt=""><img src="images/rising/base.webp" alt=""><img src="images/rising/frame.webp" alt=""><img src="images/rising/brick.webp" alt=""><img src="images/rising/home.webp" alt=""></div>
+    <div><h2>Visit or write</h2><p data-site="address"></p><p><a data-mail><span data-site="email"></span></a></p></div>
+  </div>
+</section>
+</main>
+
+<footer></footer>
+
+<script src="js/config.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
